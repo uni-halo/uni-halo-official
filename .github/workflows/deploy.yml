@@ -35,7 +35,7 @@ jobs:
         run: pnpm install
 
       - name: 构建项目
-        run: pnpm build
+        run: pnpm build-only
 
       - name: 部署到 GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
