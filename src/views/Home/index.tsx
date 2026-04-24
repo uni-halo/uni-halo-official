@@ -110,6 +110,20 @@ export const Index = () => {
           </div>
           <div className='shrink-0 flex items-center gap-4'>
             <a
+              href='https://uni-halo.925i.cn'
+              target='_blank'
+              rel='noopener'
+              className='group inline-flex items-center gap-2.5 px-4 pr-2 py-2 rounded-xl text-xs font-medium transition-all duration-300'
+              style={{
+                background: 'rgba(59,130,246,0.1)',
+                border: '1px solid rgba(59,130,246,0.25)',
+                color: '#60A5FA',
+              }}
+            >
+              V2版本
+              <ArrowUpRight className='w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5' />
+            </a>
+            <a
               href='https://github.com/uni-halo'
               target='_blank'
               rel='noopener'
@@ -246,6 +260,23 @@ export const Index = () => {
           </span>
           <span className='text-xs text-white/30'>—</span>
           <span className='text-xs text-white/40'>全新版本，即将发布</span>
+        </div>
+
+        <div className='fade-in-up mb-6'>
+          <a
+            href='https://uni-halo.925i.cn'
+            target='_blank'
+            rel='noopener'
+            className='group inline-flex items-center gap-2.5 px-6 py-3 rounded-xl text-xs font-medium transition-all duration-300'
+            style={{
+              background: 'rgba(59,130,246,0.1)',
+              border: '1px solid rgba(59,130,246,0.25)',
+              color: '#60A5FA',
+            }}
+          >
+            你好，你也可以访问 V2 版本
+            <ArrowUpRight className='w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5' />
+          </a>
         </div>
 
         {/* 描述 */}
